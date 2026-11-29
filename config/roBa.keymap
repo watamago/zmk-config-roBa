@@ -15,7 +15,7 @@
      arrows {
          layers = <7>;
          bindings =
-             <&kp LC(RIGHT>,
+             <&kp LC(RIGHT)>,
              <&kp LC(LEFT)>,
              <&kp LC(UP)>,
              <&kp LC(DOWN)>;
