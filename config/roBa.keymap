@@ -19,8 +19,8 @@
              <&kp LC(LEFT)>,
              <&kp LC(UP)>,
              <&kp LC(DOWN)>;
-         tick = <10>;
-         wait-ms = <20>;
+         tick = <30>;
+         wait-ms = <400>;
          tap-ms = <20>;
      };
 };
