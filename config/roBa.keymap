@@ -18,10 +18,10 @@
         bindings =
             <&kp LC(RIGHT)>,
             <&kp LC(LEFT)>,
-            <&kp LC(UP)>,
-            <&kp LC(DOWN)>;
+            <&kp LC(DOWN)>,
+            <&kp LC(UP)>;
 
-        tick = <80>;
+        tick = <70>;
         wait-ms = <10>;
         tap-ms = <20>;
     };
