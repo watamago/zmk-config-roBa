@@ -10,19 +10,21 @@
 
 &trackball {
     //automouse-layer = <4>;
+
     scroll-layers = <5>;
 
-     arrows {
-         layers = <7>;
-         bindings =
-             <&kp LC(RIGHT)>,
-             <&kp LC(LEFT)>,
-             <&kp LC(UP)>,
-             <&kp LC(DOWN)>;
-         tick = <30>;
-         wait-ms = <400>;
-         tap-ms = <20>;
-     };
+    arrows {
+        layers = <7>;
+        bindings =
+            <&kp LC(RIGHT)>,
+            <&kp LC(LEFT)>,
+            <&kp LC(UP)>,
+            <&kp LC(DOWN)>;
+
+        tick = <30>;
+        wait-ms = <400>;
+        tap-ms = <20>;
+    };
 };
 
 / {
@@ -130,7 +132,7 @@
         ARROW {
             bindings = <
 &kp ESCAPE      &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &trans                       &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp UP_ARROW    &kp LC(RIGHT_ARROW)  &kp LC(DOWN_ARROW)
-&kp HOME        &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &trans      &trans  &kp HOME          &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &kp END
+&kp HOME        &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &trans      &trans  &kp LC(A)         &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &kp LC(E)
 &kp LEFT_SHIFT  &kp LG(LS(LEFT_ARROW))  &trans          &kp LG(LS(RIGHT_ARROW))  &trans   &trans      &trans  &kp C_PREV        &kp LG(LEFT_ARROW)  &trans          &kp LG(RIGHT)        &kp C_NEXT
 &trans          &trans                  &trans          &trans                   &trans   &trans      &trans  &trans                                                                     &trans
             >;
