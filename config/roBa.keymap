@@ -44,7 +44,7 @@
             key-positions = <11 10>;
         };
 
-        MB2 {
+        combo_mb2 {
             bindings = <&mkp MB2>;
             key-positions = <20 21>;
         };
@@ -54,7 +54,7 @@
             key-positions = <24 25>;
         };
 
-        MB1 {
+        combo_mb1 {
             bindings = <&mkp MB1>;
             key-positions = <18 19>;
         };
