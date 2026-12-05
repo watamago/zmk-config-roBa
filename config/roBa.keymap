@@ -75,6 +75,11 @@
             bindings = <&mo 7>;
             key-positions = <7 8>;
         };
+
+        settinglayer {
+            bindings = <&mo 6>;
+            key-positions = <26 25>;
+        };
     };
 
     macros {
@@ -125,13 +130,13 @@
 &kp KP_PLUS      &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &trans                            &kp F1   &kp F2   &kp F3  &kp F4  &kp F5
 &kp KP_MINUS     &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_EQUAL  &trans      &trans  &kp F6   &kp F7   &kp F8  &kp F9  &kp F10
 &kp KP_ASTERISK  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &trans        &trans      &trans  &kp F11  &kp F12  &trans  &trans  &trans
-&kp KP_DIVIDE    &kp KP_NUMBER_0  &kp PERIOD       &kp KP_EQUAL     &trans        &trans      &trans  &trans                            &trans
+&kp KP_DIVIDE    &kp KP_NUMBER_0  &kp KP_DOT       &kp KP_EQUAL     &trans        &trans      &trans  &trans                            &trans
             >;
         };
 
         ARROW {
             bindings = <
-&kp ESCAPE      &kp LC(LS(TAB))         &kp UP_ARROW    &kp LC(TAB)              &trans                       &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp UP_ARROW    &kp LC(RIGHT_ARROW)  &kp LC(DOWN_ARROW)
+&kp F2          &kp F3                  &kp F10         &kp F11                  &kp F12                      &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp UP_ARROW    &kp LC(RIGHT_ARROW)  &kp LC(DOWN_ARROW)
 &kp HOME        &kp LEFT_ARROW          &kp DOWN_ARROW  &kp RIGHT_ARROW          &kp END  &trans      &trans  &kp LC(A)         &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &kp LC(E)
 &kp LEFT_SHIFT  &kp LG(LS(LEFT_ARROW))  &trans          &kp LG(LS(RIGHT_ARROW))  &trans   &trans      &trans  &kp C_PREV        &kp LG(LEFT_ARROW)  &trans          &kp LG(RIGHT)        &kp C_NEXT
 &trans          &trans                  &trans          &trans                   &trans   &trans      &trans  &trans                                                                     &trans
