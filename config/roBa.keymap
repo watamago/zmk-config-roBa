@@ -22,7 +22,7 @@
             <&kp LC(UP)>;
 
         tick = <70>;
-        wait-ms = <10>;
+        wait-ms = <50>;
         tap-ms = <20>;
     };
 };
